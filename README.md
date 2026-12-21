@@ -27,6 +27,8 @@ and every finding stays bound to the assets and HTTP traffic that prove it.
 
 ## PenArt upstream review
 
+Autumn-27's last verifiable public ARTEX release was `v0.3.15` at `e6ec5699` on 7 October 2026. Its file tree matches commit `d1196853` in BaaRai's history. From that snapshot to BaaRai's `v0.7.2`, 2,477 commits changed 1,837 file paths. PenArt's code baseline contains the first 2,431 of those commits. [Pinned lineage comparison](https://github.com/BaaRai/ARTEX/compare/d1196853dc9567977cb36eed8f7912b6e27f2c9f...1418228fc374b9df6bcb2fa1dded695571bf7ceb)
+
 The comparison baseline is PenArt's ARTEX snapshot `5355bee4` from 14 December 2026.
 
 | Upstream candidate | Commits and files since baseline | Capability and safety changes | Review decision |
@@ -34,7 +36,7 @@ The comparison baseline is PenArt's ARTEX snapshot `5355bee4` from 14 December 2
 | `v0.7.2` at `1418228f` | 46 commits and 78 files | Better report evidence links, local-build isolation self-test fix, and one LLM profile migration | Review this tagged version next |
 | Development `main` at `521e0121` | 206 commits and 731 files | Stronger worker filesystem and scope controls, a Windows Docker Desktop fix, new defaults for traffic capture, and six migrations after the tag | Revisit at the next upstream release |
 
-The review records evidence quality, operator scope approvals, traffic privacy, and the ability to assess a finding manually using a synthetic case. This entry reflects a source comparison. Runtime behavior and the manual skill check still need verification. [Full review note](https://github.com/wilisail/penart/blob/418d4ac136dbba2f2b7c9c504b0a3db473c5d30d/docs/penart-upstream-v0.7.2.md)
+The review records evidence quality, operator scope approvals, traffic privacy, and the ability to assess a finding manually using a synthetic case. This entry reflects a source comparison. Runtime behavior and the manual skill check still need verification. [Full review note](https://github.com/wilisail/penart/blob/6164afe91dbf3e46d47994a10060702ae19cb93b/docs/penart-upstream-v0.7.2.md)
 
 ---
 
