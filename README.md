@@ -25,6 +25,19 @@ and every finding stays bound to the assets and HTTP traffic that prove it.
 
 ---
 
+## PenArt upstream review
+
+The comparison baseline is PenArt's ARTEX snapshot `5355bee4` from 14 December 2026.
+
+| Upstream candidate | Commits and files since baseline | Capability and safety changes | Review decision |
+| --- | --- | --- | --- |
+| `v0.7.2` at `1418228f` | 46 commits and 78 files | Better report evidence links, local-build isolation self-test fix, and one LLM profile migration | Review this tagged version next |
+| Development `main` at `521e0121` | 206 commits and 731 files | Stronger worker filesystem and scope controls, a Windows Docker Desktop fix, new defaults for traffic capture, and six migrations after the tag | Revisit at the next upstream release |
+
+The review records evidence quality, operator scope approvals, traffic privacy, and the ability to assess a finding manually using a synthetic case. This entry reflects a source comparison. Runtime behavior and the manual skill check still need verification. [Full review note](https://github.com/wilisail/penart/blob/418d4ac136dbba2f2b7c9c504b0a3db473c5d30d/docs/penart-upstream-v0.7.2.md)
+
+---
+
 ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
 a scanner: a planner splits a goal into intents, workers execute them with real tools, and the
 results are written back into **two linked graphs**: one for what you know about the target, one
