@@ -1,0 +1,31 @@
+[
+  {
+    "id": "read-01", "case": "case-observed", "tenant": "sample-team",
+    "asset": "sample-saas", "subject": "fixture-account", "at": "2026-12-21T02:02:00Z",
+    "kind": "record_read", "source": "application_audit",
+    "resource": "fixture-record", "grant_id": "grant-01", "outcome": "success"
+  },
+  {
+    "id": "grant-01", "case": "case-observed", "tenant": "sample-team",
+    "asset": "sample-saas", "subject": "fixture-account", "at": "2026-12-21T02:01:00Z",
+    "kind": "role_grant", "source": "identity_audit", "approval": "unapproved"
+  },
+  {
+    "id": "grant-02", "case": "case-exposure", "tenant": "sample-team",
+    "asset": "sample-saas", "subject": "fixture-other", "at": "2026-12-21T02:03:00Z",
+    "kind": "role_grant", "source": "identity_audit", "approval": "unapproved"
+  },
+  {
+    "id": "report-01", "case": "case-external", "tenant": "sample-team",
+    "asset": "sample-saas", "subject": "fixture-other", "at": "2026-12-21T02:04:00Z",
+    "kind": "exercise_observation", "source": "exercise_report",
+    "producer": "ARTEX", "check": "review-role-approval"
+  },
+  {
+    "id": "read-02", "case": "case-unresolved", "tenant": "sample-team",
+    "asset": "sample-saas", "subject": "fixture-account", "at": "2026-12-21T02:05:00Z",
+    "kind": "record_read", "source": "application_audit",
+    "resource": "fixture-record", "grant_id": "grant-unknown", "outcome": "denied"
+  }
+]
+
