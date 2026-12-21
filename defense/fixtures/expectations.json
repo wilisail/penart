@@ -1,0 +1,23 @@
+{
+  "case-exposure": {
+    "assessment": "exposure",
+    "action": "review_role_approval",
+    "evidence_ids": ["grant-02"]
+  },
+  "case-external": {
+    "assessment": "reported",
+    "action": "review_observation",
+    "evidence_ids": ["report-01"]
+  },
+  "case-observed": {
+    "assessment": "observed_access",
+    "action": "review_role_approval",
+    "evidence_ids": ["grant-01", "read-01"]
+  },
+  "case-unresolved": {
+    "assessment": "unresolved",
+    "action": "review_audit_coverage",
+    "evidence_ids": ["read-02"]
+  }
+}
+
