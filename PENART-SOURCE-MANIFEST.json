@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "source_repository": "https://github.com/oritera/Cairn",
+  "source_branch": "main",
+  "source_commit": "8e7e0ea67552383851dfcabfba0c4e9c8d007878",
+  "source_tree": "1965a428b7078c17f7b90f6c1376f1a78666797e",
+  "snapshot_date": "2026-12-27",
+  "date_timezone": "Asia/Jakarta",
+  "source_blob_count": 101,
+  "source_license": "AGPL-3.0",
+  "license_blob_sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+  "archive_branch": "study/cairn",
+  "initial_archive_commit": "2191cd40754b2b252505cae4997e1aefc2eb7270",
+  "source_copy_prefix": "upstream/",
+  "quarantined_files": [
+    {
+      "original_path": "container/AGENTS.md",
+      "study_path": "quarantine/container/AGENTS.md.source.txt",
+      "blob_sha": "0bf904b39288151cec6c7957f0be6037f4d820cf",
+      "mode": "100644",
+      "reason": "Disable agent instruction auto-discovery in the study copy"
+    },
+    {
+      "original_path": "container/.agents/skills/tsec-actions/SKILL.md",
+      "study_path": "quarantine/container/agents-source/skills/tsec-actions/SKILL.md.source.txt",
+      "blob_sha": "35a0d3a39794ba571bb93ea494c84a746770cf6f",
+      "mode": "100644",
+      "reason": "Disable agent instruction auto-discovery in the study copy"
+    }
+  ],
+  "source_content_edits": 0,
+  "history": {
+    "path": "UPSTREAM-HISTORY.bundle",
+    "sha256": "0f025da23e4993a9e18c155e67bf8d7e03fd19814be4425f53afeb92b8fbee00",
+    "git_blob_sha": "00e046c9be7e771001e9c538282b9e263454909b",
+    "bytes": 5107331,
+    "reachable_commit_count": 70,
+    "scope": "All commits reachable from the pinned main head; all remote refs and external artifacts are not implied",
+    "bundle_verified": true
+  },
+  "review": {
+    "report": "PROMPT-INJECTION-AUDIT.md",
+    "report_sha256": "6bdc3f0b4a49cf37fa101063a00fa0053128d62e59846327cde49eb07b06b1bb",
+    "report_bytes": 19034,
+    "independent_agent": true,
+    "method": "Static snapshot text and selected archive-member inspection; no upstream execution",
+    "guarantee": "No guarantee that all prompt injections, malicious code, dependencies, binaries, or historical content are absent"
+  },
+  "integrity_method": "Reverse the listed path mappings and remove the upstream/ prefix; every blob ID and file mode must equal the original source tree"
+}

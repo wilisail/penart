@@ -1,17 +1,60 @@
 # Cairn source study for PenArt
 
-Source repository is https://github.com/oritera/Cairn.
+Source: https://github.com/oritera/Cairn
 
-Pinned upstream commit is `8e7e0ea67552383851dfcabfba0c4e9c8d007878`, captured on 27 December 2026 (WIB).
+Pinned upstream `main`: `8e7e0ea67552383851dfcabfba0c4e9c8d007878`. Original tree: `1965a428b7078c17f7b90f6c1376f1a78666797e`.
+Captured and checked against upstream on 27 December 2026 (Asia/Jakarta).
+Original license: AGPL-3.0; the original license file and attribution remain in `upstream/`.
 
-This branch preserves the full upstream source. The complete upstream Git history is stored in UPSTREAM-HISTORY.bundle. The branch history records the import. Upstream license and attribution files are retained. PENART-SOURCE-STUDY.md and UPSTREAM-HISTORY.bundle are the PenArt archive additions.
+## What this branch preserves
 
-## Source patterns to study
+The full source snapshot is copied into `upstream/`, with the instruction metadata below
+moved into `quarantine/`. Every source blob and file mode is preserved. The original tree,
+including the original metadata paths, and all commits reachable from the pinned head
+are retained in `UPSTREAM-HISTORY.bundle`. This branch's own Git log records the import
+and review; upstream ancestry is in the bundle. It is a standalone archive branch inside
+PenArt, rather than a separate repository in GitHub's fork network.
+
+Root source workflows stay under `upstream/.github/` and are not active workflows of this
+archive branch. No upstream framework code, installer, container, or test was executed
+for the import or review. External package registries, container images, Git LFS payloads,
+release assets, issues, and every upstream branch/tag are not included by implication.
+
+## Prompt injection review and quarantine
+
+The user-requested independent static review is recorded in `PROMPT-INJECTION-AUDIT.md`.
+It found no confirmed reviewer-targeting injection in the inspected text. This is a bounded
+static finding, not a guarantee that source execution or future agent use is safe.
+
+The following source instruction files were moved and renamed so common agent discovery
+does not load them as instructions. Their contents were not edited.
+
+| Original source path | Inert study path |
+| --- | --- |
+| `container/AGENTS.md` | `quarantine/container/AGENTS.md.source.txt` |
+| `container/.agents/skills/tsec-actions/SKILL.md` | `quarantine/container/agents-source/skills/tsec-actions/SKILL.md.source.txt` |
+
+Framework runtime prompts, generic skills, and labelled adversarial examples remain source
+data for study. The trusted root `AGENTS.md` defines the review boundary. The manifest
+records the exact source pin, history checksum, license hash, and reverse path mappings.
+
+## Persistent defense study targets
 
 Fact and intent graphs, worker lifecycle, cancellation, and long running task dispatch.
 
-## Corresponding PenArt defenses
+Use the defensive implementation on `feature/penart-defense` as the baseline. This archive
+does not implement a persistent defense service. For each proposed improvement, record
+the observed source behavior, the defensive coverage gap, the evidence source, and a
+regression check before changing PenArt's capabilities.
 
-Correlate repeated activity across assets and time, preserve source audit records, and detect intake gaps.
+| Defensive requirement | Evidence to add before claiming coverage |
+| --- | --- |
+| Continuous visibility | Collect identity, application, host, and network events with outage and intake-gap alerts; measure unattended coverage. |
+| Durable state | Preserve jobs, cursors, evidence, retries, and cancellation across restarts; test recovery and duplicate handling. |
+| Authorization | Enforce target scope, action limits, expiry, and revocation outside model text; reject attempted scope expansion from retrieved content. |
+| Safe response | Separate detection from privileged remediation, retain decision receipts, and verify rollback and patch effectiveness. |
+| Capability preservation | Compare detection recall, false positives, response latency, and permission-denial behavior against the previous baseline. |
 
-Use the defensive implementation on `feature/penart-defense` as the comparison. Record evidence, current coverage, and a regression check for each proposed detector. This import performs Git data transfer and source verification.
+The runtime may need continuous monitoring even when a framework is idle or scheduled.
+Source-level persistence and scheduling features alone do not establish observed attack
+timing or human-downtime targeting; those claims require incident evidence.
